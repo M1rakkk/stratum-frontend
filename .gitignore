@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+.playwright/
+.env
+.env.local
+.env.*
+!.env.example
+*.tsbuildinfo
+vite.config.*.timestamp-*
+*.log
+.DS_Store
+.idea/
+.vscode/

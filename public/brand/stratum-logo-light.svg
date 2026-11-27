@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 72" role="img" aria-labelledby="title">
+  <title id="title">Stratum</title>
+  <g fill="#FCFBF7">
+    <path d="M8 8h58L54 22H31a7 7 0 0 0-4.6 1.7L17 32H3V20L8 8Z"/>
+    <path opacity=".72" d="M7 34h13l9.4-8.3A7 7 0 0 1 34 24h21l12 14H44a7 7 0 0 0-4.6 1.7L30 48H2l12-14Z"/>
+    <path d="M17 50h16l9.4-8.3A7 7 0 0 1 47 40h20v12L55 66H7l12-14-2-2Z"/>
+  </g>
+  <text x="92" y="51" fill="#FCFBF7" font-family="Golos Text, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="2.5">STRATUM</text>
+</svg>

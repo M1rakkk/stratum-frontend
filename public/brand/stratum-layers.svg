@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">Три слоя данных Stratum</title>
+  <desc id="desc">Три взаимосвязанных геометрических слоя формируют поток в форме буквы S</desc>
+  <defs>
+    <linearGradient id="top" x1="0" x2="1">
+      <stop offset="0" stop-color="#FCFBF7" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#B4B59B" stop-opacity=".34"/>
+    </linearGradient>
+    <linearGradient id="middle" x1="0" x2="1">
+      <stop offset="0" stop-color="#B4B59B" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#797B54" stop-opacity=".88"/>
+    </linearGradient>
+    <linearGradient id="bottom" x1="0" x2="1">
+      <stop offset="0" stop-color="#FCFBF7" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#B4B59B" stop-opacity=".42"/>
+    </linearGradient>
+  </defs>
+  <path d="M28 28h576l-56 60H358l-38 34H106l56-58h126l42-36Z" fill="url(#top)" stroke="#FCFBF7" stroke-opacity=".34"/>
+  <path d="M70 116h186l42-36h210l64 70H376l-40 36H8l62-70Z" fill="url(#middle)" stroke="#D5D6C3" stroke-opacity=".68"/>
+  <path d="M104 190h188l40-36h268v48l-64 70H40l62-68h188l16-14Z" fill="url(#bottom)" stroke="#FCFBF7" stroke-opacity=".32"/>
+  <g fill="#FCFBF7" stroke="#363829" stroke-width="5">
+    <circle cx="548" cy="88" r="7"/>
+    <circle cx="572" cy="150" r="7"/>
+    <circle cx="536" cy="272" r="7"/>
+  </g>
+  <g fill="none" stroke="#B4B59B" stroke-opacity=".46" stroke-width="1">
+    <path d="M548 88h40v62h-16"/>
+    <path d="M572 150h28v122h-64"/>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+import { useState, type ReactNode } from 'react';
+import { CssBaseline, ThemeProvider } from '@mui/material';
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { ApiError } from '../api/errors';
+import { AuthProvider } from '../auth/AuthProvider';
+import { theme } from '../shared/theme/theme';
+
+export function AppProviders({ children }: { children: ReactNode }) {
+  const [queryClient] = useState(
+    () =>
+      new QueryClient({
+        defaultOptions: {
+          queries: {
+            staleTime: 10_000,
+            retry: (failureCount, error) => {
+              if (error instanceof ApiError && error.status < 500) return false;
+              return failureCount < 1;
+            },
+            refetchOnWindowFocus: true,
+          },
+          mutations: { retry: false },
+        },
+      }),
+  );
+
+  return (
+    <ThemeProvider theme={theme}>
+      <CssBaseline />
+      <QueryClientProvider client={queryClient}>
+        <AuthProvider>{children}</AuthProvider>
+      </QueryClientProvider>
+    </ThemeProvider>
+  );
+}
